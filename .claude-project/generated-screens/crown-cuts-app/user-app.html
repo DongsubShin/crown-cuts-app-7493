@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crown Cuts | Premium Barbering & Styling</title>
+    <meta name="description" content="Experience the royal treatment at Crown Cuts. Book your appointment or join our live walk-in queue.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Iconify CDN -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E3A5F',
+                        secondary: '#F59E0B',
+                        background: '#FFFFFF',
+                        card: '#F8FAFC',
+                        slate800: '#1E293B',
+                        slate900: '#0F172A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'md': '6px',
+                        'lg': '8px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1E293B;
+            background-color: #FFFFFF;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            color: #0F172A;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <header class="fixed top-0 w-full bg-white border-b border-slate-100 z-50 shadow-sm">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center">
+                <a href="#" class="text-primary font-bold text-xl tracking-tight">Crown Cuts</a>
+            </div>
+            
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-slate800 hover:text-primary font-medium transition-colors">Home</a>
+                <a href="#services" class="text-slate800 hover:text-primary font-medium transition-colors">Services</a>
+                <a href="#queue" class="text-slate800 hover:text-primary font-medium transition-colors">Walk-In Queue</a>
+                <a href="#book" class="bg-primary text-white px-5 py-2.5 rounded-md font-medium hover:bg-opacity-90 transition-all shadow-sm">Book Now</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="md:hidden">
+                <button class="text-slate900 p-2">
+                    <iconify-icon icon="lucide:menu" width="24"></iconify-icon>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="pt-32 pb-20 lg:pt-48 lg:pb-32 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <span class="inline-block py-1 px-3 rounded-full bg-amber-100 text-secondary text-sm font-bold mb-6 uppercase tracking-wider">
+                            Premium Grooming Experience
+                        </span>
+                        <h1 class="text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                            Where Every Cut is Fit for <span class="text-primary">Royalty</span>.
+                        </h1>
+                        <p class="text-lg text-slate-600 mb-10 max-w-lg leading-relaxed">
+                            Crown Cuts combines classic barbering techniques with modern style. Experience precision, comfort, and a community atmosphere.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <a href="#book" class="bg-primary text-white px-8 py-4 rounded-md font-bold text-center hover:bg-opacity-90 transition-all shadow-md">
+                                Schedule Appointment
+                            </a>
+                            <a href="#queue" class="bg-white border-2 border-slate-200 text-slate-900 px-8 py-4 rounded-md font-bold text-center hover:border-primary transition-all">
+                                View Live Queue
+                            </a>
+                        </div>
+                        <div class="mt-8 flex items-center gap-4 text-sm text-slate-500">
+                            <div class="flex -space-x-2">
+                                <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=1" alt="User">
+                                <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=2" alt="User">
+                                <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=3" alt="User">
+                            </div>
+                            <span>Join 500+ regulars this month</span>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="aspect-square rounded-2xl overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=800" alt="Barber Shop Interior" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-lg shadow-xl hidden md:block">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-amber-100 text-secondary rounded-full flex items-center justify-center">
+                                    <iconify-icon icon="lucide:clock" width="24"></iconify-icon>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-slate-500 uppercase font-bold">Current Wait</p>
+                                    <p class="text-xl font-bold text-slate-900">15 Minutes</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-4">Our Signature Services</h2>
+                    <p class="text-slate-600 max-w-2xl mx-auto">We offer a range of premium services tailored to your specific grooming needs.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="p-8 bg-card rounded-lg border border-slate-100 hover:border-secondary transition-colors group">
+                        <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <iconify-icon icon="lucide:scissors" width="28"></iconify-icon>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Classic Cut</h3>
+                        <p class="text-slate-600 mb-6">Precision haircut, neck shave, and style with premium pomade.</p>
+                        <p class="text-2xl font-bold text-primary">$35</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="p-8 bg-card rounded-lg border border-slate-100 hover:border-secondary transition-colors group">
+                        <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <iconify-icon icon="lucide:user" width="28"></iconify-icon>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Beard Sculpting</h3>
+                        <p class="text-slate-600 mb-6">Detailed beard trim, shaping, and conditioning with hot towel treatment.</p>
+                        <p class="text-2xl font-bold text-primary">$25</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="p-8 bg-card rounded-lg border border-slate-100 hover:border-secondary transition-colors group">
+                        <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <iconify-icon icon="lucide:crown" width="28"></iconify-icon>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Royal Treatment</h3>
+                        <p class="text-slate-600 mb-6">The ultimate experience: Cut, beard trim, facial, and scalp massage.</p>
+                        <p class="text-2xl font-bold text-primary">$65</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking & Queue Section -->
+        <section id="book" class="py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-5 gap-12">
+                    
+                    <!-- Booking Form (3/5 columns) -->
+                    <div class="lg:col-span-3">
+                        <div class="bg-white p-8 rounded-lg shadow-sm border border-slate-100">
+                            <h2 class="text-2xl font-bold mb-8 flex items-center gap-3">
+                                <iconify-icon icon="lucide:calendar-check" class="text-primary"></iconify-icon>
+                                Book Your Appointment
+                            </h2>
+                            
+                            <form class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-900 mb-2">Select Barber</label>
+                                        <select class="w-full px-4 py-3 rounded-md border border-slate-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all">
+                                            <option>Alex (Master Barber)</option>
+                                            <option>Jordan (Stylist)</option>
+                                            <option>Sam (Classic Cuts)</option>
+                                            <option>Chris (Beard Specialist)</option>
+                                            <option>Taylor (Modern Fades)</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-900 mb-2">Service Type</label>
+                                        <select class="w-full px-4 py-3 rounded-md border border-slate-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all">
+                                            <option>The Classic Cut</option>
+                                            <option>Beard Sculpting</option>
+                                            <option>The Royal Treatment</option>
+                                            <option>Buzz Cut</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-900 mb-2">Date</label>
+                                        <input type="date" class="w-full px-4 py-3 rounded-md border border-slate-200 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-bold text-slate-900 mb-2">Preferred Time</label>
+                                        <div class="grid grid-cols-3 gap-2">
+                                            <button type="button" class="py-2 text-sm border border-slate-200 rounded-md hover:bg-primary hover:text-white transition-colors">09:00</button>
+                                            <button type="button" class="py-2 text-sm border border-slate-200 rounded-md hover:bg-primary hover:text-white transition-colors">10:30</button>
+                                            <button type="button" class="py-2 text-sm bg-primary text-white rounded-md">11:00</button>
+                                            <button type="button" class="py-2 text-sm border border-slate-200 rounded-md hover:bg-primary hover:text-white transition-colors">13:00</button>
+                                            <button type="button" class="py-2 text-sm border border-slate-200 rounded-md hover:bg-primary hover:text-white transition-colors">14:30</button>
+                                            <button type="button" class="py-2 text-sm border border-slate-200 rounded-md hover:bg-primary hover:text-white transition-colors">16:00</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pt-4">
+                                    <button type="submit" class="w-full bg-primary text-white py-4 rounded-md font-bold hover:bg-opacity-90 transition-all shadow-md">
+                                        Confirm Booking
+                                    </button>
+                                    <p class="text-center text-xs text-slate-500 mt-4">SMS reminder will be sent 2 hours before your appointment.</p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Live Queue (2/5 columns) -->
+                    <div id="queue" class="lg:col-span-2">
+                        <div class="bg-white p-8 rounded-lg shadow-sm border border-slate-100 h-full">
+                            <div class="flex items-center justify-between mb-8">
+                                <h2 class="text-2xl font-bold flex items-center gap-3">
+                                    <iconify-icon icon="lucide:users" class="text-secondary"></iconify-icon>
+                                    Live Queue
+                                </h2>
+                                <span class="flex items-center gap-1.5 text-xs font-bold text-green-600 bg-green-50 px-2 py-1 rounded">
+                                    <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                                    LIVE
+                                </span>
+                            </div>
+
+                            <div class="space-y-6">
+                                <!-- Currently in Chair -->
+                                <div>
+                                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">In the Chair</p>
+                                    <div class="flex items-center justify-between p-4 bg-primary text-white rounded-lg">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center font-bold">JD</div>
+                                            <div>
+                                                <p class="font-bold">John D.</p>
+                                                <p class="text-xs text-white/70">With Alex</p>
+                                            </div>
+                                        </div>
+                                        <span class="text-xs font-medium bg-white/20 px-2 py-1 rounded">5m left</span>
+                                    </div>
+                                </div>
+
+                                <!-- Next in Line -->
+                                <div>
+                                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Next in Line</p>
+                                    <div class="space-y-3">
+                                        <div class="flex items-center justify-between p-4 bg-card border border-slate-100 rounded-lg">
+                                            <div class="flex items-center gap-3">
+                                                <div class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-600">MK</div>
+                                                <div>
+                                                    <p class="font-bold text-slate-900">Mike K.</p>
+                                                    <p class="text-xs text-slate-500">Wait: ~15m</p>
+                                                </div>
+                                            </div>
+                                            <iconify-icon icon="lucide:chevron-right" class="text-slate-300"></iconify-icon>
+                                        </div>
+                                        <div class="flex items-center justify-between p-4 bg-card border border-slate-100 rounded-lg">
+                                            <div class="flex items-center gap-3">
+                                                <div class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-600">RT</div>
+                                                <div>
+                                                    <p class="font-bold text-slate-900">Robert T.</p>
+                                                    <p class="text-xs text-slate-500">Wait: ~35m</p>
+                                                </div>
+                                            </div>
+                                            <iconify-icon icon="lucide:chevron-right" class="text-slate-300"></iconify-icon>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button class="w-full mt-4 border-2 border-dashed border-slate-200 py-4 rounded-lg text-slate-500 font-bold hover:border-secondary hover:text-secondary transition-all">
+                                    + Join Walk-In Queue
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="#" class="text-white font-bold text-xl tracking-tight mb-6 block">Crown Cuts</a>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Premium grooming for the modern gentleman. We take pride in every cut and ensure you leave looking your absolute best.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary transition-colors">
+                            <iconify-icon icon="lucide:instagram" width="20"></iconify-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary transition-colors">
+                            <iconify-icon icon="lucide:facebook" width="20"></iconify-icon>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary transition-colors">
+                            <iconify-icon icon="lucide:twitter" width="20"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li><a href="#home" class="hover:text-secondary transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-secondary transition-colors">Services</a></li>
+                        <li><a href="#book" class="hover:text-secondary transition-colors">Book Appointment</a></li>
+                        <li><a href="#queue" class="hover:text-secondary transition-colors">Live Queue</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Hours</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="flex justify-between"><span>Mon - Fri</span> <span>9am - 8pm</span></li>
+                        <li class="flex justify-between"><span>Saturday</span> <span>10am - 6pm</span></li>
+                        <li class="flex justify-between"><span>Sunday</span> <span>Closed</span></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="lucide:map-pin" class="text-secondary mt-1"></iconify-icon>
+                            <span>123 Grooming Ave,<br>Style City, SC 54321</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="lucide:phone" class="text-secondary"></iconify-icon>
+                            <span>(555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <iconify-icon icon="lucide:mail" class="text-secondary"></iconify-icon>
+                            <span>hello@crowncuts.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-xs">
+                <p>&copy; 2023 Crown Cuts. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
